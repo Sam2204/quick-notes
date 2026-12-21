@@ -55,7 +55,24 @@ npm run dev
 - No automated integration tests are included.
 
 ## Screenshots
-`![QuickNotes Application homepage](screenshots/Application homepage.png)`
-`![QuickNotes Notes list](screenshots/Notes list.png)`
-`![QuickNotes edit note functionality](screenshots/edit note functionality.png)`
-`![QuickNotes Input validation message](screenshots/Input validation message.png)`
+The following screenshots demonstrate the user interface and functionality of the QuickNotes application.
+
+### 1. QuickNotes Dashboard
+Displays the main application page with the form to create a new note.
+
+![QuickNotes Dashboard](screenshots/Application homepage.png)
+
+### 2. Notes List
+Displays the saved notes with their titles, descriptions and available actions.
+
+![Notes List](screenshots/notes list.png)
+
+### 3. Edit Note
+Demonstrates how users can edit and update an existing note.
+
+![Edit Note](screenshots/edit note functionality.png)
+
+### 4. Input Validation
+Demonstrates the validation message displayed when users submit invalid or empty input.
+
+![Input Validation](screenshots/input validation message.png)
