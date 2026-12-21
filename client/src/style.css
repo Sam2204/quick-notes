@@ -1,0 +1,60 @@
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f5fb;
+  color: #24243a;
+}
+.page { max-width: 1000px; margin: auto; padding: 35px 22px; min-height: 100vh; }
+.header { display: flex; align-items: center; gap: 13px; margin-bottom: 30px; }
+.logo {
+  width: 48px; height: 48px; border-radius: 13px;
+  background: #6656d9; color: white; display: grid;
+  place-items: center; font-size: 29px;
+}
+.header h1 { margin: 0 0 5px; font-size: 25px; }
+.header p { margin: 0; color: #77778b; font-size: 13px; }
+.form-card {
+  background: white; padding: 24px; border-radius: 12px;
+  box-shadow: 0 3px 15px #25205c0b; margin-bottom: 30px;
+}
+h2 { font-size: 19px; margin: 0 0 17px; }
+form { display: flex; flex-direction: column; gap: 12px; }
+input, textarea {
+  width: 100%; border: 1px solid #dedee9; border-radius: 7px;
+  padding: 12px; font: inherit; font-size: 14px; outline: none;
+}
+input:focus, textarea:focus { border-color: #7668e7; }
+textarea { resize: vertical; }
+.form-buttons { display: flex; gap: 9px; }
+button {
+  border: 0; background: #6656d9; color: white; padding: 11px 17px;
+  border-radius: 7px; font-size: 13px; cursor: pointer;
+}
+button:hover { opacity: .88; }
+button.cancel { background: #77778b; }
+.message { color: #c13d4b; font-size: 13px; margin-bottom: 0; }
+.notes-heading { display: flex; align-items: center; justify-content: space-between; }
+.notes-heading span { color: #77778b; font-size: 13px; }
+.notes-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 15px; }
+.note-card {
+  background: white; border-radius: 10px; padding: 18px;
+  box-shadow: 0 3px 15px #25205c0b; min-height: 175px;
+  display: flex; flex-direction: column;
+}
+.note-card h3 { margin: 0 0 10px; font-size: 16px; overflow-wrap: anywhere; }
+.note-card p { color: #666679; font-size: 13px; line-height: 1.6; white-space: pre-wrap; overflow-wrap: anywhere; flex: 1; }
+.note-card small { color: #9999a8; }
+.note-actions { display: flex; gap: 8px; margin-top: 14px; }
+.note-actions button { padding: 7px 12px; font-size: 12px; }
+.note-actions button.delete { background: #e65d6b; }
+.empty { color: #858598; font-size: 14px; padding: 25px 0; }
+footer { text-align: center; color: #9999a8; font-size: 12px; padding: 35px 0 10px; }
+@media (max-width: 700px) {
+  .notes-grid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 480px) {
+  .page { padding: 22px 14px; }
+  .notes-grid { grid-template-columns: 1fr; }
+  .form-card { padding: 17px; }
+}
